@@ -1,0 +1,63 @@
+VIVA NOTES – ONLINE SHOPPING WEBSITE
+Student: Sara Wadke | Roll No.: 41
+
+1. What is a database?
+A database is an organized collection of information.
+
+2. What is a table?
+A table stores information in rows and columns.
+
+3. What is a primary key?
+A primary key uniquely identifies each row. Example: customer_id.
+
+4. What is a foreign key?
+A foreign key connects one table to another. Example: customer_id in orders refers to customers.
+
+5. Why do we use categories?
+To group similar products, such as Electronics, Books and Fashion.
+
+6. What is JOIN?
+JOIN combines related information from two or more tables.
+
+7. What is AVG()?
+AVG() calculates the average value.
+
+8. What is SUM()?
+SUM() adds values.
+
+9. What is GROUP BY?
+GROUP BY puts rows with the same value into groups.
+
+10. What is WHERE?
+WHERE filters rows based on a condition.
+
+11. What is HAVING?
+HAVING filters grouped results.
+
+12. What is a trigger?
+A trigger automatically runs when an event happens in a table.
+
+13. What does our trigger do?
+When a new order item is inserted, it reduces that product's stock by the ordered quantity.
+
+14. What is a transaction?
+A transaction is a group of database operations treated as one unit.
+
+15. Why do we use ROLLBACK in trigger testing?
+ROLLBACK cancels the test changes and restores the original stock.
+
+16. What is a CHECK constraint?
+It allows only values that satisfy a condition. Example: rating must be from 1 to 5.
+
+17. What is UNIQUE?
+It prevents duplicate values in a column or combination of columns.
+
+18. What is 3NF?
+A table is in Third Normal Form when it is in 2NF and non-key columns depend only on the key, not on other non-key columns.
+
+PROJECT FLOW
+Customer -> Address
+Customer -> Order -> Order Items -> Product -> Category
+Order -> Payment
+Customer -> Review -> Product
+Order Item -> Return
